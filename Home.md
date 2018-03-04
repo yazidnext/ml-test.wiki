@@ -26,4 +26,5 @@ https://github.com/tensorflow/workshops/blob/master/extras/keras-bag-of-words/ke
     * Conda list -n mlbook (to check on a specific environment)
 
 **Face recognition**
+
 https://github.com/krasserm/face-recognition
