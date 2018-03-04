@@ -1,0 +1,24 @@
+Cours ML
+
+* Cours d'initiation au machine learning
+		https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/programming-exercises
+		https://colab.research.google.com/notebooks/mlcc/first_steps_with_tensor_flow.ipynb?hl=fr#scrollTo=YMyOxzb0ZlAH
+
+* Cours ancien avec Docker
+
+* Keras / Panda / Text classification
+https://cloud.google.com/blog/big-data/2017/10/intro-to-text-classification-with-keras-automatically-tagging-stack-overflow-posts
+
+
+Livre :
+* https://github.com/ageron/handson-ml#starting-jupyter
+* Install tensor flow / conda : 
+    * conda install -n mlbook -c conda-forge tensorflow=1.4.0 (on the env mlbook)
+* Launch Jupyter : 
+    * jupyter notebook
+* Check a module :
+    * Pip show TensorFlow
+    * Pip freeze
+* Check module in conda
+    * Conda list (to check on the active environment)
+    * Conda list -n mlbook (to check on a specific environment)
