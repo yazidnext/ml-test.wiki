@@ -25,5 +25,5 @@ https://github.com/tensorflow/workshops/blob/master/extras/keras-bag-of-words/ke
     * Conda list (to check on the active environment)
     * Conda list -n mlbook (to check on a specific environment)
 
-** Face recognition **
+**Face recognition**
 https://github.com/krasserm/face-recognition
