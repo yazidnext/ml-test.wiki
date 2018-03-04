@@ -1,4 +1,4 @@
-Cours ML
+**Cours ML**
 
 * Cours d'initiation au machine learning
 		https://developers.google.com/machine-learning/crash-course/first-steps-with-tensorflow/programming-exercises
@@ -9,8 +9,10 @@ Cours ML
 * Keras / Panda / Text classification
 https://cloud.google.com/blog/big-data/2017/10/intro-to-text-classification-with-keras-automatically-tagging-stack-overflow-posts
 
+https://github.com/tensorflow/workshops/blob/master/extras/keras-bag-of-words/keras-bow-model.ipynb
 
-Livre :
+
+**Livre :**
 * https://github.com/ageron/handson-ml#starting-jupyter
 * Install tensor flow / conda : 
     * conda install -n mlbook -c conda-forge tensorflow=1.4.0 (on the env mlbook)
