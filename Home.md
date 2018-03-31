@@ -12,6 +12,7 @@ https://cloud.google.com/blog/big-data/2017/10/intro-to-text-classification-with
 https://github.com/tensorflow/workshops/blob/master/extras/keras-bag-of-words/keras-bow-model.ipynb
 
 **Blog NLP/ML**
+
 http://ruder.io/#open
 
 **Livre :**
